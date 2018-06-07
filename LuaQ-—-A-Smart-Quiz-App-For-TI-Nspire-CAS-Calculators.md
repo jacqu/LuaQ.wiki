@@ -26,5 +26,17 @@ Special thanks to Patrick Gundlach for his Lua QR code generation code.
 * On your calculator, select LuaQ.tns in the file explorer and press [ENTER] 
 
 # Detailed Walkthrough
-
+## Double-click on "LuaQ.tns"
 [[https://github.com/jacqu/LuaQ/blob/master/doc/SC1_open.png]]
+
+## Customize the Quiz
+[[https://github.com/jacqu/LuaQ/blob/master/doc/SC2_edit.png]]
+[[https://github.com/jacqu/LuaQ/blob/master/doc/SC3_editor.png]]
+[[https://github.com/jacqu/LuaQ/blob/master/doc/SC4_questions.png]]
+
+### Label of the question
+
+Type the text that will app in the upper box of the screen. Advanced math formatting can be used.
+
+For example, the label `"What is the result of\n\\0el {√(4)}?"` gives the following result:
+[[https://github.com/jacqu/LuaQ/blob/master/doc/SC5_label.png]]
