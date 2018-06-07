@@ -109,5 +109,11 @@ Program usage is straightforward:
 * [up], [down] arrows: navigate vertically in pretty math expression when the cursor is not at the end, otherwise cycle through the questions. Questions may left unanswered or answered in any order. Validated answers are recalled when cycling through questions and may be modified at any time.
 * [left], [right] arrows: navigate horizontally in response. When cursor is and the end, [up], [down] arrows switch to respectively previous and next question **without storing the response**.
 * [enter]: store the response and switch to next question.
-* After the last question in validated, the result of the test is displayed with a QR code and a small text at the bottom of the screen. The QR code may be flashed with any dedicated mobile app. I warmly recommend the excellent free app "[Orca Scan](https://www.orcascan.com)" available on iOS and Android.
-* [tab]: active only on the QR code screen. Goes back to the questions/responses screen in read only mode the check the individual responses after the quiz. 
+* After the last question in validated, the result of the test is displayed with a QR code and a small text at the bottom of the screen. The QR code may be flashed with any dedicated mobile app. I warmly recommend the excellent free app "[Orca Scan](https://www.orcascan.com)" available on iOS and Android. **This app allows for exporting the QR code texts directly in CVS or Excel format and send it by email.**
+* [tab]: active only on the QR code screen. Goes back to the questions/responses screens in read only mode the check the individual responses after the quiz.
+
+## Interpreting the results
+
+The final screen displays a QR code encoding the quiz results like this one:
+
+[[https://github.com/jacqu/LuaQ/blob/master/doc/SC9_QR.png]]
