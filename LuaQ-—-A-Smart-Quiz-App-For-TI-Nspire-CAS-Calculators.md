@@ -114,6 +114,14 @@ Program usage is straightforward:
 
 ## Interpreting the results
 
-The final screen displays a QR code encoding the quiz results like this one:
+The final screen displays a QR code encoding the quiz result like this one:
 
 [[https://github.com/jacqu/LuaQ/blob/master/doc/SC9_QR.png]]
+
+The result is also given as a string: `Gangloff,Jacques,3,26,UNDEFINED`
+
+The 2 first field are the responses to the 2 first questions, i.e. the name an the first-name of the student.
+
+The third field is the grade, i.e. the sum of the points of all good responses.
+
+The fourth field is the pattern of the response in binary format. Here, 26 is 
