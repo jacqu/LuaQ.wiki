@@ -4,13 +4,13 @@ Simplifying the exam marking in scientific disciplines while guaranteeing a mini
 
 On the other hand, scientific calculators are designed to be used in exams. Some handheld machines have now advanced graphics, computer power, memory and even symbolic math engine. Furthermore, all lack integrated communication functionalities. The operating system is very simple, easy to upgrade and maintain. The machines are compact, robust and cheap.
 
-The TI Nspire CS CAS is one of the most powerful scientific calculator nowadays. It offers 64MB RAM, 100MB flash, an ARM926EJ-S CPU running at 133MHz, a 320x240 color display, a touchpad and last bu not least an excellent symbolic math engine. It can be programmed using TI's proprietary BASIC or using Lua, a powerful script language for embedded systems.
+The TI Nspire CX CAS is one of the most powerful scientific calculators nowadays. It offers 64 MB RAM, 100 MB flash, an ARM926EJ-S CPU running at 133 MHz, a 320x240 color display, a touchpad and last but not least an excellent symbolic math engine. It can be programed using TI's proprietary BASIC or using Lua, a powerful script language for embedded systems.
 
-So this machine could be an excellent candidate for automated exam marking. A Lua script could be used to acquire the responses. The CAS engine could be used to robustly assess mathematical expressions that are the same but not in the same form. Furthermore, since the OS is multitask, the calculator could also be use for its basic purpose, i.e. make some numerical or symbolic, scalar or matrix calculations.
+So this machine could be an excellent candidate for automated exam marking. A Lua script could be used to acquire the responses. The CAS engine could be used to robustly assess mathematical expressions that are the same but not in the same form. Furthermore, since the OS is multitasking, the calculator could also be used for its basic purpose, i.e. make some numerical or symbolic, scalar or matrix calculations.
 
-The only drawback is the lack of easy communication of the results. Here the QR code enters into play. With free mobile applications like "[Orca Scan](https://www.orcascan.com)" it is easy to flash a code displayed on the calculator and reflecting the marking results of the exam. The corresponding data can be easily exported in CVS or Excel form and sent by mail. This is exactly what LuaQ does.
+The only drawback is the lack of easy transmission of the results. Here the QR code enters into play. With free mobile applications like "[Orca Scan](https://www.orcascan.com)" it is easy to flash a code displayed on the calculator and reflecting the marking results of the exam. The corresponding data can be easily exported to CVS or Excel form and sent by mail. This is exactly what LuaQ does.
 
-Feel free to send me feedbacks to jacques.gangloff@unistra.fr 
+Feel free to send me feedback to jacques.gangloff@unistra.fr 
 
 [[https://github.com/jacqu/LuaQ/blob/master/doc/SC0_demo.png]]
 
