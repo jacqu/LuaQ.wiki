@@ -1,3 +1,5 @@
+[[https://github.com/jacqu/LuaQ/blob/master/doc/SC0_demo.png]]
+
 # Credits
 Special thanks to Patrick Gundlach for his Lua QR code generation code.
 (http://speedata.github.com/luaqrcode/)
