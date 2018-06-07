@@ -10,7 +10,7 @@ So this machine could be an excellent candidate for automated exam marking. A Lu
 
 The only drawback is the lack of easy transmission of the results. Here the QR code enters into play. With free mobile applications like "[Orca Scan](https://www.orcascan.com)" it is easy to flash a code displayed on the calculator and reflecting the marking results of the exam. The corresponding data can be easily exported to CVS or Excel form and sent by mail. This is the exact workflow of LuaQ.
 
-Feel free to send me feedback to jacques.gangloff@unistra.fr 
+Feel free to send feedback to jacques.gangloff@unistra.fr 
 
 [[https://github.com/jacqu/LuaQ/blob/master/doc/SC0_demo.png]]
 
