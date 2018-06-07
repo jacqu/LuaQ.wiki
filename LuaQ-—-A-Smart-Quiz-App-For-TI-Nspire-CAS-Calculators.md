@@ -55,11 +55,11 @@ Responses may be of 3 types:
 
 For a symbolic or alphanumerical response, enter the expected good response between double quotes. For a numerical response, enter en expected good response as a number without double quotes.
 
-Note that symbolic responses are processed by the math CAS engine of the calculator by calculating the following expression:
+Note that symbolic responses are processed by the math CAS engine of the calculator by calculating the following equation:
 
 `expand( tExpand( response - good_response ) )"`
 
-If the result is `0` then the responses match, despite differences in the expression due for example to factorization or not.
+If the result is `0` then the responses match, despite differences due for example to factorization.
 
 ### Tolerance
 
