@@ -142,7 +142,7 @@ The fourth field is the pattern of the response in binary format. Here, 28 is `0
 
 The last field, here `UNDEFINED`, gives the ID of the machine. Since this example was run in the emulator, this value is undefined. When running on a real hardware, either a unique hardware ID is given, or an alias if it was defined.
 
-= Security =
+# Security
 
 Once uploaded on the calculator, the script is not accessible anymore. There is an option in the transfer tool to wipe the whole file system of the calculator: it is recommended to check it for an exam. Furthermore, it is also recommended to erase the scratchpad (another function of the TI Nspire teacher software).
 
