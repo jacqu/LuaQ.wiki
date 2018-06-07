@@ -124,4 +124,4 @@ The 2 first field are the responses to the 2 first questions, i.e. the name an t
 
 The third field is the grade, i.e. the sum of the points of all good responses.
 
-The fourth field is the pattern of the response in binary format. Here, 26 is 
+The fourth field is the pattern of the response in binary format. Here, 28 is `00011100` in binary representation. The LSB is for the first question. `1` means good response and `0` means false response. So, in this example, a good answer was given to questions 3,4,5 which corresponds to questions with points in this quiz. 
