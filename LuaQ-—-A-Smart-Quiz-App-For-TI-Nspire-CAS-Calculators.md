@@ -4,7 +4,7 @@ Simplifying the exam marking in scientific disciplines while guaranteeing a mini
 
 On the other hand, scientific calculators are designed to be used in exams. Some handheld machines have now advanced graphics, computer power, memory and even symbolic math engine. Furthermore, all lack integrated communication functionalities. The operating system is very simple, easy to upgrade and maintain. The machines are compact, robust and cheap.
 
-The TI Nspire CX CAS is one of the most powerful scientific calculators nowadays. It offers 64 MB RAM, 100 MB flash, an ARM926EJ-S CPU running at 133 MHz, a 320x240 color display, a touchpad and last but not least an excellent symbolic math engine. It can be programed using TI's proprietary BASIC or using Lua, a powerful script language for embedded systems.
+The TI Nspire CX CAS is one of the most powerful scientific calculators nowadays (2018). It offers 64 MB RAM, 100 MB flash, an ARM926EJ-S CPU running at 133 MHz, a 320x240 color display, a touchpad and last but not least an excellent symbolic math engine. It can be programed using TI's proprietary BASIC or using Lua, a powerful script language for embedded systems.
 
 So this machine could be an excellent candidate for automated exam marking. A Lua script could be used to acquire the responses. The CAS engine could be used to robustly assess mathematical expressions that are the same but not in the same form. Furthermore, since the OS is multitasking, the calculator could also be used for its basic purpose, i.e. make some numerical or symbolic, scalar or matrix calculations.
 
