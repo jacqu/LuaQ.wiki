@@ -6,7 +6,7 @@ Special thanks to Patrick Gundlach for his Lua QR code generation code.
 
 # Features
 * Symbolic responses are evaluated with CAS math engine: robust to equation forms variations
-* A tolerance on numerical responses accuracy can be defined
+* Tolerance on numerical responses accuracy can be defined
 * The quiz result is fed back with a QR code
 * Questions and responses may use pretty print display/input math visualizer/editor
 * Machine ID is encoded in the QR code
@@ -59,7 +59,7 @@ Note that symbolic responses are processed by the math CAS engine of the calcula
 
 `expand( tExpand( response - good_response ) )"`
 
-If the result is `0` then the responses match, despite differences in the expression due for exemple to factorization or not.
+If the result is `0` then the responses match, despite differences in the expression due for example to factorization or not.
 
 ### Tolerance
 
@@ -71,7 +71,7 @@ Points are given for each good response. Note that no point may be given to info
 
 ## Aliases
 
-Each calculator has an unique identifier like `0F08000006050C28140309AD21F`. Usually a more simpler name is given to each machine labelled with a sticker on its back like `TPS54`. You can associate both values by adding in the table `QCM_ALIASES` the field `["0F08000006050C28140309AD21F"]="TPS54",`.
+Each calculator has a unique identifier like `0F08000006050C28140309AD21F`. Usually a simpler name is given to each machine labeled with a sticker on its back like `TPS54`. You can associate both values by adding in the table `QCM_ALIASES` the field `["0F08000006050C28140309AD21F"]="TPS54",`.
 
 Note that if you previously renamed the machines using TI's software, then you can find these definitions in the following configuration file:
 
@@ -85,9 +85,9 @@ Save your modifications in the Lua script editor. If no syntax error is detected
 
 Your `.tns` file is still unsaved as indicated by the `*` before `LuaQ` in the emulated calculator window. Save it to your drive by pressing [CTRL]-[S] on Windows or [cmd]-[S] on a Mac.
 
-You can now switch to the other tab in the software labelled `Contenu` in the french version, maybe `Content` in the english one.
+You can now switch to the other tab in the software labeled `Contenu` in the French version, maybe `Content` in the English one.
 
-Plug your calculator with an USB cable to your computer. It should appear in the field `Ressources`:
+Plug your calculator with a USB cable to your computer. It should appear in the field `Ressources`:
 
 [[https://github.com/jacqu/LuaQ/blob/master/doc/SC7_connect.png]]
 
@@ -120,7 +120,7 @@ The final screen displays a QR code encoding the quiz result like this one:
 
 The result is also given as a string: `Gangloff,Jacques,3,26,UNDEFINED`
 
-The 2 first field are the responses to the 2 first questions, i.e. the name an the first-name of the student.
+The first 2 fields are the responses to the first 2 questions, i.e. the name and the first-name of the student.
 
 The third field is the grade, i.e. the sum of the points of all good responses.
 
