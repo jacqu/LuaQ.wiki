@@ -1,14 +1,15 @@
+# Credits
 Special thanks to Patrick Gundlach for his Lua QR code generation code.
 (http://speedata.github.com/luaqrcode/)
 
-Features :
+# Features
 * Symbolic responses are evaluated with CAS math engine: robust to equation forms variations
 * A tolerance on numerical responses accuracy can be defined
 * The quiz result is fed back with a QR code
 * Questions and responses may use pretty print display/input math visualizer/editor
 * Machine ID is encoded in the QR code
 	
-Usage: 
+# Quick start 
 * Open LuaQ.tns in the TI-Nspire CX CAS Teacher Software
 * [Insert]->[Script Editor]->[Edit the script]
 * define the quiz in the first table called "QCM_QUESTIONS" in the script
