@@ -144,8 +144,8 @@ The last field, here `UNDEFINED`, gives the ID of the machine. Since this exampl
 
 = Security =
 
-Once uploaded on the calculator, the script is not accessible anymore. There is an option in the transfer tool to wipe the whole filesystem of the calculator: it is recommended to check it for an exam. Furthermore, it is also recommended to erase the scratchpad (another function of the TI Nspire teacher software).
+Once uploaded on the calculator, the script is not accessible anymore. There is an option in the transfer tool to wipe the whole file system of the calculator: it is recommended to check it for an exam. Furthermore, it is also recommended to erase the scratchpad (another function of the TI Nspire teacher software).
 
-For those who are paranoid, it is possible to define the security options of the `.tns` file:
+For those of you who are paranoid, it is possible to define the security options for the `.tns` file:
 
 [[https://github.com/jacqu/LuaQ/blob/master/doc/SC10_sec.png]]
