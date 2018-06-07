@@ -63,3 +63,11 @@ If the expected response is of type numerical, then a tolerance can be defined. 
 ### Points
 
 Points are given for each good response. Note that no point may be given to informative responses like the name or the first-name of the student.
+
+## Aliases
+
+Each calculator has an unique identifier like `0F08000006050C28140309AD21F`. Usually a more simpler name is given to each machine labelled with a sticker on its back like `TPS54`. You can associate both value by adding in the table `QCM_ALIASES` the field `["0F08000006050C28140309AD21F"]="TPS54",`.
+
+Note that if you previously renamed the machines using TI's software, then you can find these definitions in the following configuration file:
+
+`Library/Preferences/Texas\ Instruments/TI-Nspire\ CX\ CAS\ Teacher\ Software/CLinkPreferences.properties`
