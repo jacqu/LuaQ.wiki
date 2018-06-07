@@ -1,6 +1,6 @@
 # Introduction
 
-Simplifying exam marking in scientific disciplines while guaranteeing a minimal level of cheating is not an easy task. For example, exams using PCs should be carefully prepared to avoid any files remaining from previous sessions. Furthermore, due to the increasing complexity of the operating systems and their ubiquitous communication functionalities, it is very difficult, not to say impossible, to guarantee zero breach in the setup.
+Simplifying exam marking in scientific disciplines while guaranteeing a low level of cheating is not an easy task. For example, exams using PCs should be carefully prepared to avoid any files remaining from previous sessions. Furthermore, due to the increasing complexity of the operating systems and their ubiquitous communication functionalities, it is very difficult, not to say impossible, to guarantee zero breach in the setup.
 
 On the other hand, scientific calculators are designed to be used in exams. Some handheld machines have now advanced graphics, computer power, memory and even symbolic math engine. Furthermore, all lack integrated communication functionalities. The operating system is very simple, easy to upgrade and maintain. The machines are compact, robust and cheap.
 
