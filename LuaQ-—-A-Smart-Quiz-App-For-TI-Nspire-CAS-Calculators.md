@@ -40,3 +40,20 @@ Type the text that will app in the upper box of the screen. Advanced math format
 
 For example, the label `"What is the result of\n\\0el {√(4)}?"` gives the following result:
 [[https://github.com/jacqu/LuaQ/blob/master/doc/SC5_label.png]]
+
+### Good response
+
+Responses may be of 3 types:
+* Numerical (num)
+* Symbolic (sym)
+* Alphanumerical (string)
+
+For a symbolic or alphanumerical response, enter the expected good response between double quotes. For a numerical response, enter en expected good response as a number without double quotes.
+
+### Tolerance
+
+If the expected response is of type numerical, then a tolerance can be defined. The response is considered correct if the absolute value of the difference between the response and the good response is less or equal to the tolerance.
+
+### Points
+
+Points are given for each good response. Note that no point may be given to informative responses like the name or the first-name of the student.
