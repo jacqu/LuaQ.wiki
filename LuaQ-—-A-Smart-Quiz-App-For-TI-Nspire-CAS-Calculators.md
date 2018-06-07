@@ -25,3 +25,6 @@ Special thanks to Patrick Gundlach for his Lua QR code generation code.
 * upload LuaQ.tns to your calculator
 * On your calculator, select LuaQ.tns in the file explorer and press [ENTER] 
 
+# Detailed Walkthrough
+
+[[https://github.com/jacqu/LuaQ/blob/master/doc/SC1_open.png]]
