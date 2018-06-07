@@ -91,7 +91,7 @@ Plug your calculator with an USB cable to your computer. It should appear in the
 
 [[https://github.com/jacqu/LuaQ/blob/master/doc/SC7_connect.png]]
 
-Note that you may upload up to 20 machines simultaneously using two Ti-nspire Cx Docking Station connected together.
+Note that you may upload up to 20 machines simultaneously using two Ti-nspire Cx Docking Stations connected together.
 
 Select your machine in the `Ressources` field or multiple machines in the upper right window after having selected `Connected TI-Nspire CX` in the `Ressources` field.
 
@@ -100,3 +100,14 @@ Open the transfer tool `Tool->Transfer tool` and select `LuaQ.tns`, the file you
 [[https://github.com/jacqu/LuaQ/blob/master/doc/SC8_transfer.png]]
 
 On your calculator, press `[menu]`, select `My folders`, find and highlight `LuaQ` and press `[enter]`. The program should start.
+
+## Using the program
+
+Program usage is straightforward:
+* Upper box: question field, read only.
+* Lower box: response field, editable.
+* [up], [down] arrows: navigate vertically in pretty math expression when the cursor is not at the end, otherwise cycle through the questions. Questions may left unanswered or answered in any order. Validated answers are recalled when cycling through questions and may be modified at any time.
+* [left], [right] arrows: navigate horizontally in response. When cursor is and the end, [up], [down] arrows switch to respectively previous and next question **without storing the response**.
+* [enter]: store the response and switch to next question.
+* After the last question in validated, the result of the test is displayed with a QR code and a small text at the bottom of the screen. The QR code may be flashed with any dedicated mobile app. I warmly recommend the excellent free app "[Orca Scan](https://www.orcascan.com)" available on iOS and Android.
+* [tab]: active only on the QR code screen. Goes back to the questions/responses screen in read only mode the check the individual responses after the quiz. 
