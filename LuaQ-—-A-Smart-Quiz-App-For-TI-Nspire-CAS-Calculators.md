@@ -50,6 +50,12 @@ Responses may be of 3 types:
 
 For a symbolic or alphanumerical response, enter the expected good response between double quotes. For a numerical response, enter en expected good response as a number without double quotes.
 
+Note that symbolic responses are processed by the math CAS engine of the calculator by calculating the following expression:
+
+`expand( tExpand( response - good_response ) )"`
+
+If the result is `0` then the responses match, despite differences in the expression due for exemple to factorization or not.
+
 ### Tolerance
 
 If the expected response is of type numerical, then a tolerance can be defined. The response is considered correct if the absolute value of the difference between the response and the good response is less or equal to the tolerance.
