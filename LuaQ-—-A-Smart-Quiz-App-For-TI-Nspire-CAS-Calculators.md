@@ -27,9 +27,11 @@ Special thanks to Patrick Gundlach for his Lua QR code generation code.
 
 # Detailed Walkthrough
 ## Double-click on "LuaQ.tns"
+
 [[https://github.com/jacqu/LuaQ/blob/master/doc/SC1_open.png]]
 
 ## Customize the Quiz
+
 [[https://github.com/jacqu/LuaQ/blob/master/doc/SC2_edit.png]]
 [[https://github.com/jacqu/LuaQ/blob/master/doc/SC3_editor.png]]
 [[https://github.com/jacqu/LuaQ/blob/master/doc/SC4_questions.png]]
@@ -39,6 +41,7 @@ Special thanks to Patrick Gundlach for his Lua QR code generation code.
 Type the text that will app in the upper box of the screen. Advanced math formatting can be used.
 
 For example, the label `"What is the result of\n\\0el {√(4)}?"` gives the following result:
+
 [[https://github.com/jacqu/LuaQ/blob/master/doc/SC5_label.png]]
 
 ### Good response
@@ -75,6 +78,7 @@ Note that if you previously renamed the machines using TI's software, then you c
 ## Upload Your Quiz
 
 Save your modifications in the Lua script editor. If no syntax error is detected, the program is launched and displays a splash screen for 3 seconds:
+
 [[https://github.com/jacqu/LuaQ/blob/master/doc/SC6_splash.png]] 
 
 Your `.tns` file is still unsaved as indicated by the `*` before `LuaQ` in the emulated calculator window. Save it to your drive by pressing [CTRL]-[S] on Windows or [cmd]-[S] on a Mac.
@@ -82,11 +86,15 @@ Your `.tns` file is still unsaved as indicated by the `*` before `LuaQ` in the e
 You can now switch to the other tab in the software labelled `Contenu` in the french version, maybe `Content` in the english one.
 
 Plug your calculator with an USB cable to your computer. It should appear in the field `Ressources`:
+
 [[https://github.com/jacqu/LuaQ/blob/master/doc/SC7_connect.png]]
 
 Note that you may upload up to 20 machines simultaneously using two Ti-nspire Cx Docking Station connected together.
 
 Select your machine in the `Ressources` field or multiple machines in the upper right window after having selected `Connected TI-Nspire CX` in the `Ressources` field.
 
-Open the transfer tool `Tool->Transfer tool` and select `LuaQ.tns`, the file you previously saved. Press `Start the transfer`.
+Open the transfer tool `Tool->Transfer tool` and select `LuaQ.tns`, the file you previously saved. Press `Start the transfer`:
+
 [[https://github.com/jacqu/LuaQ/blob/master/doc/SC8_transfer.png]]
+
+On your calculator, press `[menu]`, select `My folders`, find and highlight `LuaQ` and press `[enter]`. The program should start.
