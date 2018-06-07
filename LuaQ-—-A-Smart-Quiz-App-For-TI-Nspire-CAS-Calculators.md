@@ -10,7 +10,7 @@ Features :
 	
 Usage: 
 * Open LuaQ.tns in the TI-Nspire CX CAS Teacher Software
-	** [Insert]->[Script Editor]->[Edit the script]
+** [Insert]->[Script Editor]->[Edit the script]
 	** define the quiz in the first table called "QCM_QUESTIONS" in the script
 	** if you want textual feedback of the results, define QCM_TEXT_RESULT = 1
 	** if you want to associate an alias to the machine ID, define the table QCM_ALIASES
