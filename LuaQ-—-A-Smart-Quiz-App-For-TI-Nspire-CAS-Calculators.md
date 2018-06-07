@@ -141,3 +141,11 @@ The third field is the grade, i.e. the sum of the points of all good responses.
 The fourth field is the pattern of the response in binary format. Here, 28 is `00011100` in binary representation. The LSB is for the first question. `1` means good response and `0` means false response. So, in this example, a good answer was given to questions 3,4,5 which corresponds to questions with points in this quiz. 
 
 The last field, here `UNDEFINED`, gives the ID of the machine. Since this example was run in the emulator, this value is undefined. When running on a real hardware, either a unique hardware ID is given, or an alias if it was defined.
+
+= Security =
+
+Once uploaded on the calculator, the script is not accessible anymore. There is an option in the transfer tool to wipe the whole filesystem of the calculator: it is recommended to check it for an exam. Furthermore, it is also recommended to erase the scratchpad (another function of the TI Nspire teacher software).
+
+For those who are paranoid, it is possible to define the security options of the `.tns` file:
+
+[[https://github.com/jacqu/LuaQ/blob/master/doc/SC10_sec.png]]
