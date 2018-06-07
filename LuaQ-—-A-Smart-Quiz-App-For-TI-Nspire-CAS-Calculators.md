@@ -8,7 +8,7 @@ The TI Nspire CX CAS is one of the most powerful scientific calculators nowadays
 
 So this machine could be an excellent candidate for automated exam marking. A Lua script could be used to acquire the responses. The CAS engine could be used to robustly assess mathematical expressions that are the same but not in the same form. Furthermore, since the OS is multitasking, the calculator could also be used for its basic purpose, i.e. making some numerical or symbolic, scalar or matrix calculations.
 
-The only drawback is the lack of easy transmission of the results. Here the QR code enters into play. With free mobile applications like "[Orca Scan](https://www.orcascan.com)" it is easy to flash a code displayed on the calculator reflecting the marking results of the exam. The corresponding data can be easily exported to CVS or Excel form and sent by mail. This is the exact workflow of LuaQ.
+The only drawback is the lack of easy transmission of the results. Here the QR code enters into play. With free mobile applications like "[Orca Scan](https://www.orcascan.com)" it is easy to flash a code displayed on the calculator reflecting the marking results of the exam. The corresponding data can be easily exported to CVS or Excel form and sent by email. This is the exact workflow of LuaQ.
 
 Feel free to send feedback to jacques.gangloff@unistra.fr 
 
