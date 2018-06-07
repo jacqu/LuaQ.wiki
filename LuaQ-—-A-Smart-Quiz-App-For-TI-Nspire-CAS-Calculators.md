@@ -66,8 +66,15 @@ Points are given for each good response. Note that no point may be given to info
 
 ## Aliases
 
-Each calculator has an unique identifier like `0F08000006050C28140309AD21F`. Usually a more simpler name is given to each machine labelled with a sticker on its back like `TPS54`. You can associate both value by adding in the table `QCM_ALIASES` the field `["0F08000006050C28140309AD21F"]="TPS54",`.
+Each calculator has an unique identifier like `0F08000006050C28140309AD21F`. Usually a more simpler name is given to each machine labelled with a sticker on its back like `TPS54`. You can associate both values by adding in the table `QCM_ALIASES` the field `["0F08000006050C28140309AD21F"]="TPS54",`.
 
 Note that if you previously renamed the machines using TI's software, then you can find these definitions in the following configuration file:
 
 `Library/Preferences/Texas\ Instruments/TI-Nspire\ CX\ CAS\ Teacher\ Software/CLinkPreferences.properties`
+
+## Uploading Your Quiz
+
+Save your modifications in the Lua script editor. If no syntax error is detected, the program is launched and displays a splash screen for 3 seconds:
+[[https://github.com/jacqu/LuaQ/blob/master/doc/SC6_splash.png]] 
+
+Your `.tns` file is still unsaved as indicated by the `*` before `LuaQ` in the emulated calculator window. Save it to your drive by pressing [CTRL]-[S] on Windows or [cmd]-[S] on a Mac.
