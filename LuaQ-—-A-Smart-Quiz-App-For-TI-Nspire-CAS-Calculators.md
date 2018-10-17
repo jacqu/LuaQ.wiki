@@ -73,7 +73,7 @@ Note that symbolic responses are processed by the math CAS engine of the calcula
 
 `norm(answer-good_answer)`
 
-If the result is `0` then the responses match, despite differences due for example to factorization. Note that if the good answer is expected to be scalar, each term is repackaged as a one-by-one matrix since the `norm` function is only valid for matrices.
+If the result is `0` then the entered answer matches the expected one, despite differences due for example to factorization. If the answer is expected to be scalar, each term is repackaged as a one-by-one matrix since the `norm` function is only valid for matrices.
 
 ### Tolerance
 
